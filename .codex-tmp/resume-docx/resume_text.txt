@@ -1,0 +1,42 @@
+Naga Hansika Sanaboina
+Phone: 8885291504 | Email: nsanaboi@gitam.in| linkedin.com/in/hansika2806 - github.com/hansika2806 - leetcode.com/u/GV2023002424 [links: nsanaboi@gitam.in => mailto:nsanaboi@gitam.in; linkedin.com/in/hansika2806 => https://linkedin.com/in/hansika2806/; github.com/hansika2806 => https://github.com/hansika2806; leetcode.com/u/GV2023002424 => https://leetcode.com/u/GV2023002424/]
+PROFESSIONAL SUMMARY
+Final-year B.Tech Computer Science (AI/ML) student who builds and ships full-stack, agentic AI systems end-to-end — Generative AI applications, RAG (Retrieval-Augmented Generation) pipelines, conversational AI/chatbots, workflow automation, APIs, and data pipelines. Has hands-on experience with prompt engineering, test automation, and Agile/SDLC practices, including unit, integration, and regression testing backed by CI/CD. Active in hackathons and technical competitions, building AI-driven and data-driven applications for cross-functional teams. Strong foundation in responsible AI, data governance, and human-in-the-loop design, with the initiative to adapt quickly in minimal-direction environments.
+EDUCATION
+    Gandhi Institute of Technology and Management (GITAM), Visakhapatnam    2023 – 2027
+B.Tech in Computer Science Engineering — AI/ML Specialization | CGPA: 8.0 / 10
+Relevant Coursework: Data Structures & Algorithms, Operating Systems, DBMS, Machine Learning, Deep Learning, NLP, Data Science, Networks
+TECHNICAL SKILLS
+Languages: Python, Java, JavaScript, C
+AI / ML: PyTorch, TensorFlow/Keras, Scikit-learn, HuggingFace Transformers, LangGraph (multi-agent orchestration), Prompt Engineering, RAG (Retrieval-Augmented Generation), ChromaDB, Groq (Llama 3.1 70B), Stable-Baselines3 (PPO), OR-Tools
+Full-Stack: React, FastAPI, REST APIs, CSS, SQLite, WebSockets, Python Flask, Agile/SDLC, Unit & Integration Testing, Workflow Automation
+Web3 / Blockchain: Solidity, Hardhat, web3.py, Smart Contract Escrow Design (Polygon Amoy testnet)
+Tools: Git, GitHub, Docker, DevOps, CI/CD (GitHub Actions), Test Automation, Linux (WSL2), Pandas, Scipy, Data Pipelines, VS Code
+PROJECTS
+    MedScribe — AI Clinical Documentation Copilot    Cognizant Technoverse Mar 2026 Python, LangGraph, FastAPI, React, Groq/Llama 3.3 70B, faster-whisper, PaddleOCR
+GitHub: https://github.com/hansika2806/MedScribe                            Deploy Link : med-scribe-o9jr-lyart.vercel.app [links: https://github.com/hansika2806/MedScribe => https://github.com/hansika2806/MedScribe]
+        Built a 19-step agentic AI pipeline (LangGraph) that listens to a doctor-patient conversation and reads on-screen lab reports in parallel, then auto-generates a structured clinical note — engineered to cut documentation time from ~15–20 minutes to under a minute per visit.
+        Integrated 3 ML models — speech-to-text, speaker identification (faster-whisper + pyannote), and OCR (PaddleOCR) — so the system captures both spoken symptoms and lab values without manual entry.
+        Implemented a retrieval-augmented generation (RAG) layer that grounds every recommendation in clinical guideline documents and auto-maps diagnoses to ICD-10 codes, with source citations for every claim.
+        Designed dual safety/quality guardrails and a human-approval workflow that flags drug interactions or low-confidence sections for physician review before anything is saved — AI assists, doesn't auto-decide.
+    UIDAI Governance Intelligence Framework    UIDAI Hackathon Python, Pandas, scikit-learn, SARIMA, SHAP, Streamlit, Docker, MLflow, Pandera
+GitHub: https://github.com/hansika2806/UIDAI [links: https://github.com/hansika2806/UIDAI => https://github.com/hansika2806/UIDAI]
+        Developed a production-grade ML pipeline that processes nationwide Aadhaar enrollment and update data to compute 4 composite governance indices, surfacing which states are heading toward operational stress before it becomes a service backlog.
+        Added automated data quality checks (schema validation contracts) and continuous drift monitoring (KS-test/PSI) so the pipeline flags bad data or model decay before it silently corrupts downstream reports.
+        Combined time-series forecasting, clustering, and anomaly detection (SHAP-explainable) into 4 composite governance indices, delivered via an interactive Streamlit dashboard, containerized with Docker.
+    Backed by 50+ automated tests and CI/CD (GitHub Actions) — built to production engineering standards, not a notebook demo.
+Guest Chat Application
+Full-Stack — Next.js, React, Node.js, Express, TypeScript, MySQL,Prisma, node-cron, jsonwebtoken
+Github: https://github.com/hansika2806/ChatRoom                      Deploy link : chatroom-five-xi.vercel.app [links: https://github.com/hansika2806/ChatRoom => https://github.com/hansika2806/ChatRoom; chatroom-five-xi.vercel.app => chatroom-five-xi.vercel.app]
+        Built a full-stack real-time chat application with token-based guest authentication, public chat rooms, one-to-one direct messaging, and user blocking with automatic message filtering
+    Implemented live message delivery via timestamp-cursor polling (no WebSockets), with interval cleanup to prevent duplicate or stacked requests across conversation switches
+    Verified all API contracts against the live backend via Postman before implementation — identified and resolved a request-field mismatch and an unread-count endpoint bug
+    Diagnosed and fixed a Next.js server-side rendering (SSR) hydration bug causing incorrect authentication-state redirects on page refresh
+WORK EXPERIENCE
+    Infosys Springboard — AI Engineering Intern    Aug 2026 – Present
+        Build an AI-powered synthetic user generation system for product research (Infosys 8-week AI Engineering track), simulating realistic user personas to support product decisions.
+    Adnecto Technologies — Full Stack Developer Intern    Jun 2026 – Jul 2026
+        Full-stack MERN development: built responsive front-end features using 3 core technologies (React.js, Next.js, Tailwind CSS), converting UI mockups into production-ready components. Designed and optimized secure RESTful APIs using Node.js/Express, including JWT-based authentication and role-based access control.
+LEADERSHIP AND ACTIVITIES
+        Smart India Hackathon 2025 — National Runner-Up: built KMPAS, an AI-driven train induction and scheduling system for Kochi Metro Rail (OR-Tools + PPO reinforcement learning), presented directly to Kochi Metro Rail Limited officials at the national finals.
+        Cisco Certified Network Associate (CCNA) Curriculum (Modules 1–3) – Completed: Introduction to Networks (ITN); Switching, Routing, and Wireless Essentials (SRWE); Enterprise Networking, Security, and Automation (ENSA).

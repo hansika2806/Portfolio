@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Portfolio of Naga Hansika Sanaboina, an AI/ML full-stack engineer building agentic AI systems, RAG pipelines, APIs, automation, and data-driven products."
+    >
+    <title>Naga Hansika Sanaboina | AI/ML Full-Stack Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Naga Hansika Sanaboina home">
+        <span class="brand-mark">HS</span>
+        <span class="brand-name">Hansika</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero" data-reveal>
+        <div class="hero-copy">
+          <p class="eyebrow">Final-year B.Tech CSE (AI/ML) - GITAM Visakhapatnam</p>
+          <h1>Naga Hansika Sanaboina</h1>
+          <p class="hero-lede">
+            I build agentic AI and full-stack systems that listen, retrieve,
+            reason, automate workflows, and ship as usable products.
+          </p>
+          <div class="hero-actions" aria-label="Portfolio actions">
+            <a class="button primary" href="#work">View work</a>
+            <a class="button secondary" href="assets/resume/Hansika_Sanaboina_CV.docx">Download resume</a>
+          </div>
+          <ul class="hero-links" aria-label="Profile links">
+            <li><a href="mailto:nsanaboi@gitam.in">Email</a></li>
+            <li><a href="https://linkedin.com/in/hansika2806/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/hansika2806" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="https://leetcode.com/u/GV2023002424/" target="_blank" rel="noreferrer">LeetCode</a></li>
+          </ul>
+        </div>
+
+        <div class="hero-stage" aria-label="Visual system map of Hansika's AI engineering work">
+          <img
+            class="hero-art"
+            src="assets/hero-lattice.png"
+            alt="Abstract system map linking speech, parsing, retrieval, reasoning, guardrails, and deployment."
+          >
+          <canvas id="signalCanvas" aria-hidden="true"></canvas>
+          <div class="system-note note-one">
+            <span>19-step</span>
+            <strong>LangGraph clinical pipeline</strong>
+          </div>
+          <div class="system-note note-two">
+            <span>50+ tests</span>
+            <strong>CI-backed ML governance</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="Resume highlights">
+        <div>
+          <span>Current focus</span>
+          <strong>Agentic AI systems</strong>
+        </div>
+        <div>
+          <span>CGPA</span>
+          <strong>8.0 / 10</strong>
+        </div>
+        <div>
+          <span>Hackathon</span>
+          <strong>SIH 2025 runner-up</strong>
+        </div>
+        <div>
+          <span>Strength</span>
+          <strong>RAG, APIs, automation</strong>
+        </div>
+      </section>
+
+      <section id="work" class="section work-section" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow">Selected builds</p>
+          <h2>Systems with a pulse, a pipeline, and a deployment path.</h2>
+          <p>
+            Three resume-backed projects showing how Hansika moves from AI
+            idea to product surface: clinical documentation, governance
+            intelligence, and secure full-stack messaging.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <img
+              src="assets/medscribe-panel.png"
+              alt="MedScribe project visual with speech, OCR, RAG, and ICD-10 blocks."
+            >
+            <div class="project-body">
+              <p class="project-meta">Cognizant Technoverse - Mar 2026</p>
+              <h3>MedScribe - AI Clinical Documentation Copilot</h3>
+              <p>
+                Built a 19-step LangGraph pipeline that listens to
+                doctor-patient conversations, reads lab reports in parallel,
+                and generates structured clinical notes in under a minute.
+              </p>
+              <ul class="project-points">
+                <li>Integrated faster-whisper, pyannote, PaddleOCR, FastAPI, React, and Groq/Llama 3.3 70B.</li>
+                <li>Added RAG grounding, ICD-10 mapping, source citations, and physician approval guardrails.</li>
+              </ul>
+              <div class="tag-row" aria-label="MedScribe stack">
+                <span>Python</span><span>LangGraph</span><span>FastAPI</span><span>React</span><span>RAG</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/hansika2806/MedScribe" target="_blank" rel="noreferrer">Code</a>
+                <a href="https://med-scribe-o9jr-lyart.vercel.app" target="_blank" rel="noreferrer">Live</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="assets/uidai-panel.png"
+              alt="UIDAI governance framework visual with index grid, drift watch, and test signal."
+            >
+            <div class="project-body">
+              <p class="project-meta">UIDAI Hackathon</p>
+              <h3>UIDAI Governance Intelligence Framework</h3>
+              <p>
+                Developed a production-grade ML pipeline for Aadhaar
+                enrollment and update data, computing four composite
+                governance indices to surface operational stress early.
+              </p>
+              <ul class="project-points">
+                <li>Combined SARIMA forecasting, clustering, anomaly detection, SHAP explanations, and Streamlit.</li>
+                <li>Added Pandera validation, KS-test/PSI drift monitoring, Docker, MLflow, and 50+ CI tests.</li>
+              </ul>
+              <div class="tag-row" aria-label="UIDAI stack">
+                <span>Python</span><span>Pandas</span><span>scikit-learn</span><span>Docker</span><span>MLflow</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/hansika2806/UIDAI" target="_blank" rel="noreferrer">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="assets/chatroom-panel.png"
+              alt="Guest Chat project visual with rooms, direct messages, authentication, and JWT shield."
+            >
+            <div class="project-body">
+              <p class="project-meta">Full-stack application</p>
+              <h3>Guest Chat Application</h3>
+              <p>
+                Built a real-time chat app with token-based guest
+                authentication, public rooms, one-to-one messaging, blocking,
+                and automatic message filtering.
+              </p>
+              <ul class="project-points">
+                <li>Implemented live delivery with timestamp-cursor polling and interval cleanup across conversations.</li>
+                <li>Verified API contracts in Postman and fixed SSR hydration redirects plus unread-count bugs.</li>
+              </ul>
+              <div class="tag-row" aria-label="Guest Chat stack">
+                <span>Next.js</span><span>React</span><span>Express</span><span>TypeScript</span><span>MySQL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/hansika2806/ChatRoom" target="_blank" rel="noreferrer">Code</a>
+                <a href="https://chatroom-five-xi.vercel.app" target="_blank" rel="noreferrer">Live</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills-section" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow">Engineering range</p>
+          <h2>AI systems, product code, and the testing habits to keep both honest.</h2>
+        </div>
+
+        <div class="skills-shell">
+          <div class="tab-bar" role="tablist" aria-label="Skill groups">
+            <button id="tab-ai" class="tab is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-ai" data-tab="ai">AI/ML</button>
+            <button id="tab-fullstack" class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-fullstack" data-tab="fullstack">Full-stack</button>
+            <button id="tab-systems" class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-systems" data-tab="systems">Systems</button>
+            <button id="tab-web3" class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-web3" data-tab="web3">Web3</button>
+          </div>
+
+          <div id="panel-ai" class="skill-panel is-active" role="tabpanel" aria-labelledby="tab-ai" data-panel="ai">
+            <h3>AI / ML</h3>
+            <p>PyTorch, TensorFlow/Keras, scikit-learn, HuggingFace Transformers, LangGraph, prompt engineering, RAG, ChromaDB, Groq, Stable-Baselines3 PPO, OR-Tools.</p>
+          </div>
+          <div id="panel-fullstack" class="skill-panel" role="tabpanel" aria-labelledby="tab-fullstack" data-panel="fullstack" hidden>
+            <h3>Full-stack</h3>
+            <p>React, Next.js, FastAPI, Flask, Node.js, Express, REST APIs, WebSockets, CSS, SQLite, MySQL, Prisma, JWT authentication.</p>
+          </div>
+          <div id="panel-systems" class="skill-panel" role="tabpanel" aria-labelledby="tab-systems" data-panel="systems" hidden>
+            <h3>Quality and delivery</h3>
+            <p>Git, GitHub, Docker, GitHub Actions, CI/CD, DevOps, Linux WSL2, test automation, unit testing, integration testing, regression testing, data pipelines.</p>
+          </div>
+          <div id="panel-web3" class="skill-panel" role="tabpanel" aria-labelledby="tab-web3" data-panel="web3" hidden>
+            <h3>Web3 / blockchain</h3>
+            <p>Solidity, Hardhat, web3.py, smart contract escrow design, and Polygon Amoy testnet workflows.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow">Experience and proof</p>
+          <h2>Internships, competitions, and applied learning.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">Aug 2026 - Present</span>
+            <h3>AI Engineering Intern - Infosys Springboard</h3>
+            <p>
+              Building an AI-powered synthetic user generation system for
+              product research as part of the Infosys 8-week AI Engineering track.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">Jun 2026 - Jul 2026</span>
+            <h3>Full Stack Developer Intern - Adnecto Technologies</h3>
+            <p>
+              Built responsive React.js, Next.js, and Tailwind CSS features,
+              then designed secure Node.js/Express APIs with JWT authentication
+              and role-based access control.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">2025</span>
+            <h3>Smart India Hackathon - National Runner-Up</h3>
+            <p>
+              Built KMPAS, an AI-driven train induction and scheduling system
+              for Kochi Metro Rail using OR-Tools and PPO reinforcement learning.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">Completed</span>
+            <h3>CCNA Curriculum Modules 1-3</h3>
+            <p>
+              Completed ITN, SRWE, and ENSA modules covering networking,
+              switching, routing, wireless essentials, security, and automation.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section" data-reveal>
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Open to AI engineering, full-stack, and applied ML opportunities.</h2>
+          <p>
+            Based on the resume, Hansika is strongest where product interfaces
+            meet AI pipelines, data governance, and human-in-the-loop safety.
+          </p>
+        </div>
+        <div class="contact-actions" aria-label="Contact options">
+          <a class="button primary" href="mailto:nsanaboi@gitam.in">nsanaboi@gitam.in</a>
+          <a class="button secondary" href="tel:8885291504">8885291504</a>
+          <a class="button secondary" href="https://github.com/hansika2806" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Portfolio built from resume details for Naga Hansika Sanaboina.</p>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
