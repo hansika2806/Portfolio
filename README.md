@@ -2,7 +2,7 @@
 
 > Personal portfolio site for **Naga Hansika Sanaboina**, a final-year B.Tech CSE (AI/ML) student at GITAM Visakhapatnam — showcasing agentic AI systems, full-stack projects, and engineering skills.
 
-🔗 **Live:** [hansika2806.github.io/Portfolio](https://hansika2806.github.io/Portfolio) *(or your deployed URL)*
+🔗 **Live Website:** [https://hansika2806.github.io/Portfolio/](https://hansika2806.github.io/Portfolio/)
 
 ---
 
