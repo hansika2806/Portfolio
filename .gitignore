@@ -1,0 +1,11 @@
+# Temporary/generated files
+.codex-tmp/
+server-err.log
+server-out.log
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
