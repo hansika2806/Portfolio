@@ -229,17 +229,6 @@ h3 {
   background: var(--paper-strong);
 }
 
-.hero-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  padding: 0;
-  margin: 1.45rem 0 0;
-  list-style: none;
-  color: #30322c;
-  font-weight: 750;
-}
-
 .hero-stage {
   position: relative;
   aspect-ratio: 16 / 10;
@@ -488,6 +477,19 @@ h3 {
   font-size: 1.25rem;
 }
 
+.skill-groups {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.skill-groups p {
+  margin-bottom: 0;
+}
+
+.skill-groups strong {
+  color: var(--lime);
+}
+
 .experience-section {
   background: var(--paper);
 }
@@ -535,6 +537,34 @@ h3 {
   color: var(--muted);
 }
 
+.company-link {
+  display: inline-grid;
+  gap: 0.55rem;
+  width: 100%;
+  margin-top: 0.95rem;
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  background: var(--white);
+  padding: 0.8rem;
+  text-decoration: none;
+}
+
+.company-link:hover {
+  background: #f2fbff;
+}
+
+.company-link img {
+  width: min(210px, 100%);
+  height: auto;
+}
+
+.company-link span {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.78rem;
+  font-weight: 850;
+  text-transform: uppercase;
+}
+
 .contact-section {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -556,7 +586,7 @@ h3 {
 
 .contact-actions {
   justify-content: flex-end;
-  max-width: 400px;
+  max-width: 540px;
 }
 
 .site-footer {

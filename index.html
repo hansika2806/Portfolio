@@ -40,12 +40,6 @@
             <a class="button primary" href="#work">View work</a>
             <a class="button secondary" href="assets/resume/Hansika_Sanaboina_CV.docx">Download resume</a>
           </div>
-          <ul class="hero-links" aria-label="Profile links">
-            <li><a href="mailto:nsanaboi@gitam.in">Email</a></li>
-            <li><a href="https://linkedin.com/in/hansika2806/" target="_blank" rel="noreferrer">LinkedIn</a></li>
-            <li><a href="https://github.com/hansika2806" target="_blank" rel="noreferrer">GitHub</a></li>
-            <li><a href="https://leetcode.com/u/GV2023002424/" target="_blank" rel="noreferrer">LeetCode</a></li>
-          </ul>
         </div>
 
         <div class="hero-stage" aria-label="Visual system map of Hansika's AI engineering work">
@@ -68,20 +62,20 @@
 
       <section class="proof-strip" aria-label="Resume highlights">
         <div>
-          <span>Current focus</span>
-          <strong>Agentic AI systems</strong>
+          <span>Domains</span>
+          <strong>Artificial Intelligence, Machine Learning, Agentic AI</strong>
         </div>
         <div>
-          <span>CGPA</span>
-          <strong>8.0 / 10</strong>
+          <span>Engineering</span>
+          <strong>Full-stack, DevOps, MLOps, Cloud Computing</strong>
         </div>
         <div>
           <span>Hackathon</span>
-          <strong>SIH 2025 runner-up</strong>
+          <strong>SIH 2025 Finalist (PS 25081), National Runner-Up</strong>
         </div>
         <div>
-          <span>Strength</span>
-          <strong>RAG, APIs, automation</strong>
+          <span>Strengths</span>
+          <strong>AI workflows, secure APIs, automation, deployment readiness</strong>
         </div>
       </section>
 
@@ -90,9 +84,9 @@
           <p class="eyebrow">Selected builds</p>
           <h2>Systems with a pulse, a pipeline, and a deployment path.</h2>
           <p>
-            Three resume-backed projects showing how Hansika moves from AI
+            Four portfolio projects showing how Hansika moves from AI
             idea to product surface: clinical documentation, governance
-            intelligence, and secure full-stack messaging.
+            intelligence, autonomous trust tooling, and secure full-stack messaging.
           </p>
         </div>
 
@@ -176,6 +170,32 @@
               </div>
             </div>
           </article>
+
+          <article class="project-card">
+            <img
+              src="assets/autonotrust-panel.svg"
+              alt="AutonoTrust project visual with trust checks, scoring, and deployment readiness."
+            >
+            <div class="project-body">
+              <p class="project-meta">Autonomous AI trust tooling</p>
+              <h3>AutonoTrust</h3>
+              <p>
+                Built a trust-focused autonomous systems project that frames
+                AI decisions through reliability checks, explainability signals,
+                and deployment-readiness views.
+              </p>
+              <ul class="project-points">
+                <li>Highlights safety, governance, and evaluation thinking for autonomous AI workflows.</li>
+                <li>Packages the work with a public GitHub source link so the approach is easy to inspect.</li>
+              </ul>
+              <div class="tag-row" aria-label="AutonoTrust stack">
+                <span>Agentic AI</span><span>Trust Scoring</span><span>Governance</span><span>Evaluation</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/hansika2806/AutonoTrust" target="_blank" rel="noreferrer">Code</a>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -188,26 +208,35 @@
         <div class="skills-shell">
           <div class="tab-bar" role="tablist" aria-label="Skill groups">
             <button id="tab-ai" class="tab is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-ai" data-tab="ai">AI/ML</button>
+            <button id="tab-agentic" class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-agentic" data-tab="agentic">Agentic AI</button>
             <button id="tab-fullstack" class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-fullstack" data-tab="fullstack">Full-stack</button>
-            <button id="tab-systems" class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-systems" data-tab="systems">Systems</button>
-            <button id="tab-web3" class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-web3" data-tab="web3">Web3</button>
+            <button id="tab-devops" class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-devops" data-tab="devops">DevOps / MLOps</button>
+            <button id="tab-cloud" class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-cloud" data-tab="cloud">Cloud</button>
           </div>
 
           <div id="panel-ai" class="skill-panel is-active" role="tabpanel" aria-labelledby="tab-ai" data-panel="ai">
-            <h3>AI / ML</h3>
-            <p>PyTorch, TensorFlow/Keras, scikit-learn, HuggingFace Transformers, LangGraph, prompt engineering, RAG, ChromaDB, Groq, Stable-Baselines3 PPO, OR-Tools.</p>
+            <h3>Artificial Intelligence and Machine Learning</h3>
+            <p>PyTorch, TensorFlow/Keras, scikit-learn, Hugging Face Transformers, computer vision/OCR, forecasting, clustering, anomaly detection, SHAP explainability, and model evaluation.</p>
+          </div>
+          <div id="panel-agentic" class="skill-panel" role="tabpanel" aria-labelledby="tab-agentic" data-panel="agentic" hidden>
+            <h3>Agentic AI</h3>
+            <p>LangGraph, retrieval-augmented generation, ChromaDB/vector search, prompt engineering, workflow orchestration, guardrails, tool use, and human-in-the-loop review.</p>
           </div>
           <div id="panel-fullstack" class="skill-panel" role="tabpanel" aria-labelledby="tab-fullstack" data-panel="fullstack" hidden>
             <h3>Full-stack</h3>
-            <p>React, Next.js, FastAPI, Flask, Node.js, Express, REST APIs, WebSockets, CSS, SQLite, MySQL, Prisma, JWT authentication.</p>
+            <div class="skill-groups" aria-label="Structured full-stack skills">
+              <p><strong>Frontend:</strong> React.js, Next.js, Tailwind CSS, responsive UI development.</p>
+              <p><strong>Backend:</strong> Node.js, Express.js, REST APIs.</p>
+              <p><strong>Security:</strong> JWT authentication, role-based access control.</p>
+            </div>
           </div>
-          <div id="panel-systems" class="skill-panel" role="tabpanel" aria-labelledby="tab-systems" data-panel="systems" hidden>
-            <h3>Quality and delivery</h3>
-            <p>Git, GitHub, Docker, GitHub Actions, CI/CD, DevOps, Linux WSL2, test automation, unit testing, integration testing, regression testing, data pipelines.</p>
+          <div id="panel-devops" class="skill-panel" role="tabpanel" aria-labelledby="tab-devops" data-panel="devops" hidden>
+            <h3>DevOps and MLOps</h3>
+            <p>Git, GitHub, Docker, GitHub Actions, CI/CD, MLflow, Pandera validation, drift monitoring, test automation, unit testing, integration testing, regression testing, and data pipelines.</p>
           </div>
-          <div id="panel-web3" class="skill-panel" role="tabpanel" aria-labelledby="tab-web3" data-panel="web3" hidden>
-            <h3>Web3 / blockchain</h3>
-            <p>Solidity, Hardhat, web3.py, smart contract escrow design, and Polygon Amoy testnet workflows.</p>
+          <div id="panel-cloud" class="skill-panel" role="tabpanel" aria-labelledby="tab-cloud" data-panel="cloud" hidden>
+            <h3>Cloud Computing</h3>
+            <p>Cloud computing fundamentals, cloud-ready deployment workflows, Vercel deployment, API hosting patterns, Linux WSL2 environments, and configuration management.</p>
           </div>
         </div>
       </section>
@@ -235,12 +264,16 @@
               then designed secure Node.js/Express APIs with JWT authentication
               and role-based access control.
             </p>
+            <a class="company-link" href="https://adnecto.in/" target="_blank" rel="noreferrer" aria-label="Adnecto Technologies company website">
+              <img src="assets/adnecto-logo.png" alt="Adnecto Technologies logo">
+              <span>Company website</span>
+            </a>
           </article>
           <article class="timeline-item">
             <span class="timeline-date">2025</span>
-            <h3>Smart India Hackathon - National Runner-Up</h3>
+            <h3>SIH 2025 - National Runner-Up and Finalist</h3>
             <p>
-              Built KMPAS, an AI-driven train induction and scheduling system
+              2025 finalist for PS ID: 25081. Built KMPAS, an AI-driven train induction and scheduling system
               for Kochi Metro Rail using OR-Tools and PPO reinforcement learning.
             </p>
           </article>
@@ -258,22 +291,22 @@
       <section id="contact" class="contact-section" data-reveal>
         <div>
           <p class="eyebrow">Contact</p>
-          <h2>Open to AI engineering, full-stack, and applied ML opportunities.</h2>
+          <h2>Open to AI/ML, agentic AI, full-stack, DevOps, MLOps, and cloud computing opportunities.</h2>
           <p>
-            Based on the resume, Hansika is strongest where product interfaces
-            meet AI pipelines, data governance, and human-in-the-loop safety.
+            Strengths: building product interfaces around AI workflows,
+            retrieval pipelines, secure APIs, automation, and deployment-ready systems.
           </p>
         </div>
         <div class="contact-actions" aria-label="Contact options">
-          <a class="button primary" href="mailto:nsanaboi@gitam.in">nsanaboi@gitam.in</a>
-          <a class="button secondary" href="tel:8885291504">8885291504</a>
+          <a class="button primary" href="mailto:nagahansika42@gmail.com">nagahansika42@gmail.com</a>
+          <a class="button secondary" href="https://linkedin.com/in/hansika2806/" target="_blank" rel="noreferrer">LinkedIn</a>
           <a class="button secondary" href="https://github.com/hansika2806" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button secondary" href="https://leetcode.com/u/GV2023002424/" target="_blank" rel="noreferrer">LeetCode</a>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>Portfolio built from resume details for Naga Hansika Sanaboina.</p>
       <a href="#home">Back to top</a>
     </footer>
 
