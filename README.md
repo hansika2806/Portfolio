@@ -12,7 +12,7 @@
 - **Projects** — four selected builds with live demos and source links:
   - **MedScribe** — 19-step LangGraph clinical documentation copilot (Cognizant Technoverse)
   - **UIDAI Governance Intelligence Framework** — production-grade ML pipeline with drift monitoring & CI
-  - **AutonoTrust** — trust-centered autonomous systems project
+  - **AutonoTrust (VadaChain)** — decentralized multi-agent AI marketplace with auditor-gated blockchain escrow
   - **Guest Chat Application** — real-time full-stack chat with token-based auth (Next.js + MySQL)
 - **Skills** — tabbed panel covering AI/ML, Agentic AI, Full-stack, DevOps/MLOps, and Cloud Computing
 - **Experience & Education** timeline

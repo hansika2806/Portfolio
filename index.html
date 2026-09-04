@@ -174,22 +174,27 @@
           <article class="project-card">
             <img
               src="assets/autonotrust-panel.svg"
-              alt="AutonoTrust project visual with trust checks, scoring, and deployment readiness."
+              alt="VadaChain project visual with task intake, agent graph, escrow lock, and audit verdict."
             >
             <div class="project-body">
-              <p class="project-meta">Autonomous AI trust tooling</p>
-              <h3>AutonoTrust</h3>
+              <p class="project-meta">Decentralized multi-agent AI system</p>
+              <h3>AutonoTrust (VadaChain)</h3>
               <p>
-                Built a trust-focused autonomous systems project that frames
-                AI decisions through reliability checks, explainability signals,
-                and deployment-readiness views.
+                Built a decentralized AI work marketplace that turns plain-English
+                requests into verified deliverables, releasing escrowed payment only
+                when an independent sandboxed audit passes.
               </p>
               <ul class="project-points">
-                <li>Highlights safety, governance, and evaluation thinking for autonomous AI workflows.</li>
-                <li>Packages the work with a public GitHub source link so the approach is easy to inspect.</li>
+                <li>Orchestrated requester, matcher, executor, and auditor agents in LangGraph with RAG task memory and a critique-driven retry loop.</li>
+                <li>Used Solidity escrow on Polygon Amoy: only the assigned auditor wallet can release funds; on-chain success rates inform executor matching.</li>
               </ul>
               <div class="tag-row" aria-label="AutonoTrust stack">
-                <span>Agentic AI</span><span>Trust Scoring</span><span>Governance</span><span>Evaluation</span>
+                <span>React</span>
+                <span>FastAPI</span>
+                <span>LangGraph</span>
+                <span>Solidity</span>
+                <span>Polygon Amoy</span>
+                <span>ChromaDB</span>
               </div>
               <div class="project-links">
                 <a href="https://github.com/hansika2806/AutonoTrust" target="_blank" rel="noreferrer">Code</a>
