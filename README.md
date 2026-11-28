@@ -47,7 +47,7 @@ Portfolio/
     ├── uidai-panel.png
     ├── chatroom-panel.png
     └── resume/
-        └── Hansika_Sanaboina_CV.docx
+        └── MyResume.pdf
 ```
 
 ---
