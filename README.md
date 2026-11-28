@@ -47,7 +47,7 @@ Portfolio/
     ├── uidai-panel.png
     ├── chatroom-panel.png
     └── resume/
-        └── MyResume.pdf
+        └── Hansika_2023-2027_resume.pdf
 ```
 
 ---
