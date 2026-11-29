@@ -9,11 +9,12 @@
 ## ✨ Highlights
 
 - **Hero section** with an animated lattice canvas visualising the AI engineering stack
-- **Projects** — four selected builds with live demos and source links:
+- **Projects** — five selected builds with project details and source links:
   - **MedScribe** — 19-step LangGraph clinical documentation copilot (Cognizant Technoverse)
   - **UIDAI Governance Intelligence Framework** — production-grade ML pipeline with drift monitoring & CI
   - **AutonoTrust (VadaChain)** — decentralized multi-agent AI marketplace with auditor-gated blockchain escrow
   - **Guest Chat Application** — real-time full-stack chat with token-based auth (Next.js + MySQL)
+  - **Civic Response Hub** — neighborhood issue reporting and response board with WebSocket updates and Django triage
 - **Skills** — tabbed panel covering AI/ML, Agentic AI, Full-stack, DevOps/MLOps, and Cloud Computing
 - **Experience & Education** timeline
 - **Contact** section with direct email + social links
@@ -46,6 +47,7 @@ Portfolio/
     ├── medscribe-panel.png
     ├── uidai-panel.png
     ├── chatroom-panel.png
+    ├── civic-response-panel.svg
     └── resume/
         └── Hansika_2023-2027_resume.pdf
 ```

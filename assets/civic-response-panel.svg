@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Civic Response Hub project visual</title>
+  <desc id="desc">A neighborhood response dashboard with live report counts, incident status rows, and a map pin.</desc>
+  <rect width="960" height="600" fill="#fffdf7"/>
+  <g stroke="#11120f" stroke-width="3" opacity="0.07">
+    <path d="M0 72h960M0 144h960M0 216h960M0 288h960M0 360h960M0 432h960M0 504h960"/>
+    <path d="M96 0v600M192 0v600M288 0v600M384 0v600M480 0v600M576 0v600M672 0v600M768 0v600M864 0v600"/>
+  </g>
+  <rect x="78" y="68" width="804" height="464" rx="18" fill="#f7f7f1" stroke="#11120f" stroke-width="6"/>
+  <rect x="78" y="68" width="804" height="82" rx="16" fill="#11120f"/>
+  <path d="M78 132h804v18H78z" fill="#11120f"/>
+  <g fill="#fffdf7" font-family="Segoe UI, Arial, sans-serif">
+    <text x="116" y="112" font-size="31" font-weight="800">cornerdesk</text>
+    <text x="116" y="133" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="2">NEIGHBOURHOOD RESPONSE BOARD</text>
+  </g>
+  <circle cx="814" cy="108" r="8" fill="#d6ff64"/>
+  <text x="832" y="114" fill="#fffdf7" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="700">LIVE</text>
+  <g stroke="#11120f" stroke-width="4">
+    <rect x="110" y="176" width="204" height="96" rx="12" fill="#d6ff64"/>
+    <rect x="332" y="176" width="204" height="96" rx="12" fill="#fffdf7"/>
+    <rect x="554" y="176" width="292" height="96" rx="12" fill="#ff5a3d"/>
+  </g>
+  <g fill="#11120f" font-family="Segoe UI, Arial, sans-serif">
+    <text x="136" y="220" font-size="34" font-weight="850">12</text>
+    <text x="136" y="250" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="800">OPEN REPORTS</text>
+    <text x="358" y="220" font-size="34" font-weight="850">04</text>
+    <text x="358" y="250" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="800">IN PROGRESS</text>
+    <text x="580" y="220" font-size="34" font-weight="850">28</text>
+    <text x="580" y="250" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="800">RESOLVED THIS MONTH</text>
+  </g>
+  <rect x="110" y="298" width="462" height="194" rx="12" fill="#fffdf7" stroke="#11120f" stroke-width="4"/>
+  <text x="136" y="333" fill="#11120f" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="800">CURRENT REPORTS</text>
+  <path d="M136 350h410M136 397h410M136 444h410" stroke="#11120f" stroke-width="2" opacity="0.16"/>
+  <g fill="#11120f" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">
+    <text x="136" y="380">Street light out</text>
+    <text x="136" y="427">Blocked footpath</text>
+    <text x="136" y="474">Water leak</text>
+  </g>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="800" text-anchor="middle">
+    <rect x="416" y="360" width="108" height="28" rx="14" fill="#fff1c1" stroke="#11120f" stroke-width="2"/>
+    <text x="470" y="379" fill="#11120f">REPORTED</text>
+    <rect x="416" y="407" width="108" height="28" rx="14" fill="#d4eeee" stroke="#11120f" stroke-width="2"/>
+    <text x="470" y="426" fill="#11120f">IN PROGRESS</text>
+    <rect x="416" y="454" width="108" height="28" rx="14" fill="#e4edc5" stroke="#11120f" stroke-width="2"/>
+    <text x="470" y="473" fill="#11120f">ACKNOWLEDGED</text>
+  </g>
+  <rect x="592" y="298" width="254" height="194" rx="12" fill="#e8eee3" stroke="#11120f" stroke-width="4"/>
+  <path d="M606 352l49-26 42 20 45-28 35 22 55-19v144H606z" fill="#d4dfcc"/>
+  <path d="M606 376l69-18 52 31 55-18 65 18M628 298l18 194M716 298l-10 194M800 298l-22 194" fill="none" stroke="#fffdf7" stroke-width="11"/>
+  <path d="M719 349c-25 0-42 18-42 41 0 31 42 67 42 67s42-36 42-67c0-23-17-41-42-41z" fill="#ff5a3d" stroke="#11120f" stroke-width="4"/>
+  <circle cx="719" cy="390" r="12" fill="#fffdf7" stroke="#11120f" stroke-width="3"/>
+  <rect x="345" y="514" width="270" height="52" rx="10" fill="#0aa6a6" stroke="#11120f" stroke-width="4"/>
+  <text x="480" y="548" fill="#fffdf7" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="800">REPORT · RESPOND · RESOLVE</text>
+</svg>
